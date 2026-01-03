@@ -1,0 +1,102 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] billing-service                                                    [jar]
+[INFO] chat-service-RAG                                                   [jar]
+[INFO] config-service                                                     [jar]
+[INFO] customer-service                                                   [jar]
+[INFO] discovery-service                                                  [jar]
+[INFO] gateway-service                                                    [jar]
+[INFO] inventory-service                                                  [jar]
+[INFO] order-service                                                      [jar]
+[INFO] Activite2                                                          [pom]
+[INFO] 
+[INFO] -------------------< ma.emsi.samih:billing-service >--------------------
+[INFO] Building billing-service 0.0.1-SNAPSHOT                            [1/9]
+[INFO]   from billing-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ billing-service ---
+[INFO] Deleting C:\Users\saads\OneDrive\Documents\Coding\J2EE\J2EE-Mega-Project\billing-service\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ billing-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ billing-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 16 source files with javac [debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/entities/Bill.java:[24,31] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[6,48] package org.springframework.ai.google.genai.text does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[7,43] cannot find symbol
+  symbol:   class GoogleGenAiEmbeddingConnectionDetails
+  location: package org.springframework.ai.google.genai
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[8,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[9,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[12,48] package org.springframework.ai.google.genai.text does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[36,12] cannot find symbol
+  symbol:   class VectorStore
+  location: class ma.emsi.samih.billingservice.config.RagConfig
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[9,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[10,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[25,19] cannot find symbol
+  symbol:   class VectorStore
+  location: class ma.emsi.samih.billingservice.service.ChatService
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[27,67] cannot find symbol
+  symbol:   class VectorStore
+  location: class ma.emsi.samih.billingservice.service.ChatService
+[INFO] 10 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] billing-service 0.0.1-SNAPSHOT ..................... FAILURE [  7.529 s]
+[INFO] chat-service-RAG 0.0.1-SNAPSHOT .................... SKIPPED
+[INFO] config-service 0.0.1-SNAPSHOT ...................... SKIPPED
+[INFO] customer-service 0.0.1-SNAPSHOT .................... SKIPPED
+[INFO] discovery-service 0.0.1-SNAPSHOT ................... SKIPPED
+[INFO] gateway-service 0.0.1-SNAPSHOT ..................... SKIPPED
+[INFO] inventory-service 0.0.1-SNAPSHOT ................... SKIPPED
+[INFO] order-service 0.0.1-SNAPSHOT ....................... SKIPPED
+[INFO] Activite2 1.0-SNAPSHOT ............................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.902 s
+[INFO] Finished at: 2026-01-03T09:02:12+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.0:compile (default-compile) on project billing-service: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[6,48] package org.springframework.ai.google.genai.text does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[7,43] cannot find symbol
+[ERROR]   symbol:   class GoogleGenAiEmbeddingConnectionDetails
+[ERROR]   location: package org.springframework.ai.google.genai
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[8,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[9,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[12,48] package org.springframework.ai.google.genai.text does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/config/RagConfig.java:[36,12] cannot find symbol
+[ERROR]   symbol:   class VectorStore
+[ERROR]   location: class ma.emsi.samih.billingservice.config.RagConfig
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[9,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[10,42] package org.springframework.ai.vectorstore does not exist
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[25,19] cannot find symbol
+[ERROR]   symbol:   class VectorStore
+[ERROR]   location: class ma.emsi.samih.billingservice.service.ChatService
+[ERROR] /C:/Users/saads/OneDrive/Documents/Coding/J2EE/J2EE-Mega-Project/billing-service/src/main/java/ma/emsi/samih/billingservice/service/ChatService.java:[27,67] cannot find symbol
+[ERROR]   symbol:   class VectorStore
+[ERROR]   location: class ma.emsi.samih.billingservice.service.ChatService
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
